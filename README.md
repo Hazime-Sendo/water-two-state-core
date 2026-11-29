@@ -1,5 +1,8 @@
 # water-two-state-core
 
+[![DOI (all versions)](https://zenodo.org/badge/DOI/10.5281/zenodo.23199719.svg)](https://doi.org/10.5281/zenodo.23199719)
+[![DOI v2.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.24650148.svg)](https://doi.org/10.5281/zenodo.24650148)
+
 Verification code for the extended two-state (LDL/HDL) free-energy landscape
 model of liquid water's thermodynamic anomalies, accompanying:
 
@@ -24,7 +27,11 @@ extrapolated there); not properties of water. Interval certificates are local. T
 Reproduce: install Python 3.11+ and `pip install numpy scipy sympy mpmath python-flint iapws pytest matplotlib hypothesis`,
 then run `pytest integrated/tests` (expected: 13 passed) and
 `python integrated/code/reproduce_modelC.py integrated out.json`.
-Code license: Apache-2.0 (see `LICENSE`).
+Code license: Apache-2.0 (see `LICENSE`). Research data and numerical results: CC BY 4.0 (see `LICENSE-DATA.md`).
+
+**Archive and citation (v2.0.0, published 2026-11-29).** GitHub Release: <https://github.com/Hazime-Sendo/water-two-state-core/releases/tag/v2.0.0> (commit `56259694e2fe1af478897fe800989d6a14bc623f`).
+Zenodo version DOI: [10.5281/zenodo.24650148](https://doi.org/10.5281/zenodo.24650148); concept DOI (all versions): [10.5281/zenodo.23199719](https://doi.org/10.5281/zenodo.23199719).
+Release ZIP SHA-256: `354c6cee5767db375238aeebca65ead2055ab2bed0bceab5db19338ee4965e36`. The v2.0.0 tag and assets are not changed by later documentation updates.
 
 ## Research-history disclosure (please read)
 
@@ -70,7 +77,8 @@ literature Widom points are independent of parameter selection — see `docs/PRO
 | `docs/` | `PROVENANCE.md` (research history), `SCOPE.md`, `VALIDATION.md`. |
 | `results/` | Committed outputs of the most recent run. |
 | `requirements.txt` | Pinned dependencies (numpy, scipy, iapws). |
-| `LICENSE` | Apache License 2.0. |
+| `LICENSE` | Apache License 2.0 (code). |
+| `LICENSE-DATA.md` | CC BY 4.0 notice for research data and numerical results, with scope and exclusions. |
 
 IAPWS-95 reference values are generated on the fly with the `iapws` package;
 no reference data file is needed.
