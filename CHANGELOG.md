@@ -1,5 +1,10 @@
 # Changelog
 
+## Documentation update after v2.0.0 publication (2026-11-29)
+- Added Zenodo DOIs (version 10.5281/zenodo.24650148; concept 10.5281/zenodo.23199719) and DOI badges to `README.md` and `CITATION.cff`.
+- Added `LICENSE-DATA.md` (CC BY 4.0 for research data and numerical results; code remains Apache-2.0; third-party assets keep their own licenses).
+- No change to code, data, results, tags or release assets.
+
 ## v2.0.0 (integrated version)
 - Added `integrated/`: Models B and C, TSTE core and specification, geometry/crossing/J-profile/melting-curve analyses, local interval certification of Model C, external-host reproduction record, 13 tests, SHA-256 manifest.
 - Model A files, parameters, results, tags v1.1.1/v1.1.2 and their Zenodo records are unchanged.

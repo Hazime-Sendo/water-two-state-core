@@ -6,11 +6,16 @@ authors:
   - family-names: "Sendo"
     given-names: "Hazime"
     orcid: "https://orcid.org/0009-0007-3285-0308"
-# version: this file describes release v2.0.0 (integrated version).
-# The Version DOI of v2.0.0 is added in a separate change after Zenodo registration (not yet assigned).
-# Earlier versions: v1.1.1 (10.5281/zenodo.24210776), v1.1.2 (10.5281/zenodo.24410335; as recorded by the author, to be checked on Zenodo).
+# This file describes release v2.0.0 (integrated version), published 2026-11-29.
+# Earlier versions: v1.1.1 (10.5281/zenodo.24210776), v1.1.2 (10.5281/zenodo.24410335).
+# License: code Apache-2.0; research data and numerical results CC BY 4.0 (see LICENSE-DATA.md).
 version: "2.0.0"
+date-released: "2026-11-29"
+doi: "10.5281/zenodo.24650148"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24650148"
+    description: "Zenodo version DOI (v2.0.0)"
   - type: doi
     value: "10.5281/zenodo.23199719"
     description: "Zenodo concept DOI (all versions)"
