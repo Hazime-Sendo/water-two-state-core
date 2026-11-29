@@ -1,0 +1,39 @@
+name: water-v2_0_0-verify
+# Audit pattern inherited from the duft-core workflow: pinned dependencies, SHA-256 integrity of the subtree,
+# tests, reproduction runner, evidence upload. Runs on pull requests and pushes that touch integrated/.
+on:
+  pull_request:
+    paths: ["integrated/**", ".github/workflows/water-v2_0_0-verify.yml"]
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths: ["integrated/**", ".github/workflows/water-v2_0_0-verify.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install pinned dependencies
+        run: pip install -r integrated/requirements.txt
+      - name: Integrity of the subtree
+        run: cd integrated && sha256sum -c MANIFEST_SHA256.txt
+      - name: Tests (13)
+        run: python -B -m pytest -q -p no:cacheprovider integrated/tests
+      - name: Reproduction of the Model C headline numbers
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          python -B integrated/code/reproduce_modelC.py integrated "$RUNNER_TEMP/out/reproduce.json"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: water-v2_0_0-evidence
+          path: ${{ runner.temp }}/out
+          retention-days: 90
