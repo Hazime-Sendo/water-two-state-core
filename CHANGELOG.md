@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.0.0 (integrated version)
+- Added `integrated/`: Models B and C, TSTE core and specification, geometry/crossing/J-profile/melting-curve analyses, local interval certification of Model C, external-host reproduction record, 13 tests, SHA-256 manifest.
+- Model A files, parameters, results, tags v1.1.1/v1.1.2 and their Zenodo records are unchanged.
+- `CITATION.cff`: version set to 2.0.0; the version DOI is added in a separate change after Zenodo registration.
+
 ## v1.1.2-candidate (unreleased, local only)
 - Docs/comments only: README title, "specific volumes (cm^3/g)", model-construction note, "reproduced / not guaranteed" section; removed "independent"/"out-of-sample" wording for the Widom points; code comments in `model_final.py` and `verify_model.py` corrected (AST of executable code unchanged; only string literals/comments differ).
 - 2026-11-20: `docs/PROVENANCE.md` extended (A2: four-stage procedure recorded in the 2026-10 supplementary text; B2: failed reconstruction of its objective, J = 4.94 at the final parameters vs 0.30-0.42 for free minimization); README research-history paragraph; Figure 1 now computed on a 1 MPa grid with an automatic Table 5 check. No model, parameter or numerical result changed.

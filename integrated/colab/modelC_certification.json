@@ -1,0 +1,405 @@
+{
+ "convexity_J_lt_2RT_at_180K": true,
+ "results": [
+  {
+   "line": "TMD",
+   "P": 0.1,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    277.4488891601562,
+    277.44890136718743
+   ],
+   "width": 1.2207031204525265e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 2.621440007288811e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "TMD",
+   "P": 25,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    271.4905395507813,
+    271.49055175781257
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 2.621440007288811e-07,
+   "seconds": 0.4
+  },
+  {
+   "line": "TMD",
+   "P": 50,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    265.570947265625,
+    265.5709594726563
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 2.621440007288811e-07,
+   "seconds": 0.4
+  },
+  {
+   "line": "TMD",
+   "P": 75,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    259.56243896484375,
+    259.562451171875
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 2.621440007288811e-07,
+   "seconds": 0.4
+  },
+  {
+   "line": "TMD",
+   "P": 100,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    253.22247314453125,
+    253.22248535156248
+   ],
+   "width": 1.2207031232946974e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 2.621440007288811e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "kT",
+   "P": 0.1,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    219.57185058593748,
+    219.57186279296872
+   ],
+   "width": 1.2207031232946974e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 2.621440007288811e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "kT",
+   "P": 25,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    217.60357666015625,
+    217.60358886718748
+   ],
+   "width": 1.2207031232946974e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 2.621440007288811e-07,
+   "seconds": 0.4
+  },
+  {
+   "line": "kT",
+   "P": 50,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    215.1598510742187,
+    215.15986328124995
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.7
+  },
+  {
+   "line": "kT",
+   "P": 75,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    212.05745849609377,
+    212.05747070312503
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.9
+  },
+  {
+   "line": "kT",
+   "P": 100,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    208.10120849609376,
+    208.10122070312502
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.9
+  },
+  {
+   "line": "Cp",
+   "P": 0.1,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    232.50277099609377,
+    232.50278320312503
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.9
+  },
+  {
+   "line": "Cp",
+   "P": 25,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    227.23365478515626,
+    227.23366699218752
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.6
+  },
+  {
+   "line": "Cp",
+   "P": 50,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    221.64822998046873,
+    221.6482421875
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.4
+  },
+  {
+   "line": "Cp",
+   "P": 75,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    215.64580078125,
+    215.64581298828125
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "Cp",
+   "P": 100,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    209.07071533203123,
+    209.0707275390625
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "c",
+   "P": 0.1,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    227.0016845703125,
+    227.00169677734374
+   ],
+   "width": 1.2207031232946974e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 2.621440007288811e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "c",
+   "P": 25,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    224.59489746093752,
+    224.59490966796875
+   ],
+   "width": 1.2207031232946974e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "c",
+   "P": 50,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    221.5880737304687,
+    221.58808593749995
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "c",
+   "P": 75,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    217.8166259765625,
+    217.81663818359374
+   ],
+   "width": 1.2207031232946974e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.5
+  },
+  {
+   "line": "c",
+   "P": 100,
+   "status": "CERTIFIED_LOCAL",
+   "bracket": [
+    213.086669921875,
+    213.08668212890626
+   ],
+   "width": 1.2207031261368684e-05,
+   "exist": true,
+   "unique_and_max_in_bracket": true,
+   "positivity_on_bracket": {
+    "kappa_T": true,
+    "Cp": true,
+    "kappa_S": true,
+    "Gxx": true
+   },
+   "x_enclosure_width": 5.242880014577622e-07,
+   "seconds": 0.5
+  }
+ ]
+}

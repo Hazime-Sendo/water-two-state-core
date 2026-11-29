@@ -10,6 +10,22 @@ model of liquid water's thermodynamic anomalies, accompanying:
 Every number quoted in the manuscript is computed by the script here from the
 model definition — nothing is copied from the manuscript by hand.
 
+## Integrated version (v2.0.0)
+
+`integrated/` adds the code, data and results of the integrated paper
+*Water Anomalies Across 0–100 MPa: Phenomenological Unification, Thermodynamic Structure, and Model Limits*
+(Hazime Sendo; the manuscript files are not part of this release until the journal's policy on sharing manuscript versions has been checked):
+Model A (unchanged, `src/`), the thermodynamically consistent Models B and C, the TSTE calculation core
+(`integrated/tste/`, specification in `integrated/tste/TSTE_SPEC.md`), geometry/stability/sensitivity analyses,
+local interval certification of Model C, the external-host reproduction record (`integrated/colab/`) and 13 tests.
+Everything of v1.1.x (Model A, tags v1.1.1 and v1.1.2) is kept unchanged.
+Model results only, calibrated to IAPWS-95 values on 255–300 K (partly metastable with respect to ice Ih; IAPWS-95 is
+extrapolated there); not properties of water. Interval certificates are local. Third-party independent replication has not been done.
+Reproduce: install Python 3.11+ and `pip install numpy scipy sympy mpmath python-flint iapws pytest matplotlib hypothesis`,
+then run `pytest integrated/tests` (expected: 13 passed) and
+`python integrated/code/reproduce_modelC.py integrated out.json`.
+Code license: Apache-2.0 (see `LICENSE`).
+
 ## Research-history disclosure (please read)
 
 - The **original optimization scripts and logs for the ten fitted parameters were not found.** The optimization itself

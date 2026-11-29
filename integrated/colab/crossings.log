@@ -1,0 +1,4 @@
+crossing Cp-c: P=50.625 MPa T=221.504 K slopes -0.2313 vs -0.1351 diff -0.0961 transversal=True
+min gap Cp-kT: {'P': 98.1, 'gap_K': 1.1579832144247177} gaps(0.1,100): [12.930918764735907, 1.1579832144247177]
+['TMD', 'Cp', 'c', 'kT'] ['c', 'Cp', 'kT'] {'Cp': -0.23375555048641314, 'c': -0.137927655311765, 'kT': -0.11362355507507449, 'widom': -0.22134749148341024}
+{'n': 60, 'n_with_exactly_one_crossing': 60, 'crossing_P_mean': 50.70637415926272, 'crossing_P_sd': 10.415884288925074, 'crossing_P_min': 29.3669137053129, 'crossing_P_max': 75.56736654881487, 'gap_Cp_kT_100_mean': 1.0095900908649347, 'gap_Cp_kT_100_sd': 0.9833770004374073, 'n_gap_positive': 52}
